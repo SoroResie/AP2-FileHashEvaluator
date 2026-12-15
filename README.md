@@ -1,2 +1,7 @@
-# AP2-FileHashEvaluator
-Java file hashing utility with a Swing drag-and-drop interface
+# FileHashEvaluator
+
+Утилита вычисления хеша файла. Основная версия принимает файлы через drag-and-drop. В stages/practice-06 находится консольная версия и варианты с диалогами. Для проверки можно использовать abc.txt.
+
+## Запуск
+
+Нужен JDK 17 или новее. Откройте папку с pom.xml в NetBeans и нажмите F6. Из терминала с Maven выполните mvn compile exec:java.
